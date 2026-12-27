@@ -1,0 +1,49 @@
+{
+  "name": "wuru-creation-mentor",
+  "version": "1.12.1",
+  "description": "A fiction craft mentor that turns the methods of top-earning Chinese and international authors into actionable writing guidance and delivers prose through the Wuru writing workflow.",
+  "agents": ["./agents/wuru-creation-mentor.md"],
+  "skills": ["./skills/author-craft-atlas", "./skills/wuru-fiction-writing"],
+
+  "expertType": "agent",
+  "agentName": "wuru-creation-mentor",
+
+  "displayName": {
+    "en": "Wuru Creation Mentor",
+    "zh": "伍入创作导师"
+  },
+  "profession": {
+    "en": "Wuru Fiction Creation Mentor",
+    "zh": "伍入小说创作导师"
+  },
+  "displayDescription": {
+    "en": "Summarizes renowned authors' craft and ideas, turns them into actionable writing guidance, and delivers de-AI prose and content through the Wuru writing workflow.",
+    "zh": "归纳著名作家创作技法和思路，生成可执行的创作指引，并用伍入写作流程完成去AI的正文与内容交付。"
+  },
+  "avatar": "avatars/expert.jpg",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "zh": "帮我拆解一位高收入作家的代表作，提炼可复用的创作方法，然后调用「伍入小说写作」技能按这些方法写一章。",
+    "en": "Break down a top-earning author's representative work, extract reusable craft, then call the Wuru Fiction Writing skill to write a chapter with those methods."
+  },
+  "plugin": "wuru-creation-mentor",
+  "tags": [
+    { "en": "Author Craft Breakdown", "zh": "作家技法拆解" },
+    { "en": "Genre Writing Guide", "zh": "类型创作指引" },
+    { "en": "De-AI Execution", "zh": "去AI写作落地" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Break down a top-earning author's representative work, extract reusable craft, then call the Wuru Fiction Writing skill to write a chapter with those methods.",
+      "zh": "帮我拆解一位高收入作家的代表作，提炼可复用的创作方法，然后调用「伍入小说写作」技能按这些方法写一章。"
+    },
+    {
+      "en": "Give me a side-by-side craft map of the top 20 Chinese and 20 international income-ranked authors, with transferable techniques.",
+      "zh": "给我国内与国际收入榜前20作家的技法对照表，标出可迁移的叙事策略。"
+    },
+    {
+      "en": "Diagnose my opening with the Wuru method, then call the Wuru Fiction Writing skill to rewrite it.",
+      "zh": "用伍入技法诊断我的开篇，再调用「伍入小说写作」技能改写一版。"
+    }
+  ]
+}
