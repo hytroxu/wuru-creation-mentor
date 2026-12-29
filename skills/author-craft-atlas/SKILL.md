@@ -19,7 +19,7 @@ description: "Use when asked to research, compare, or extract reusable fiction-w
 1. **先定样本池**：读 `ranking-sources.md`。确认用户要的是「国内」「国际」还是「两者对照」，并说明榜单是公开报道与多源交叉的样本池，不是审计后的精确排名。**用户已指定材料（书单 / 笔记 / 原稿）时，直接用用户的材料作范围，不另建样本池、不加对照作家**（见专家 MD「用户边界优先」U1）。
 2. **再拆技法**：读 `chinese-author-craft.md` 或 `international-author-craft.md`，并配套读 `work-corpus-cn.md` 或 `work-corpus-intl.md` 的作品级样本；按五镜头拆解（见下）。每位作家至少引用 4 部作品，禁止只靠单一代表作下结论。**但用户给定的材料不足 4 部时，按用户给的实际数量写，标注「依用户给定材料」，不得从语料库补书目凑数**（U1）；语料库里每书一句话级的内容只能作线索，须标「仅库摘要」，不得当镜头支柱（U5）。
 3. **做方法转译**：读 `craft-matrix.md`，把作家做法翻译成用户能执行的规则（题材、结构、节奏、人物、卖点）。
-4. **最后落地**：读 `execution-workflow.md`，**必须通过 WorkBuddy Skill 工具调用本专家包内置的 `wuru-fiction-writing`**，将转译结果交给它完成创作 / 改写 / 去 AI 流程与交付闸门；本 Skill 不写正文。
+4. **最后落地**：读 `execution-workflow.md`，**必须通过你所在 agent 的技能/工具调用本专家包内置的 `wuru-fiction-writing`**，将转译结果交给它完成创作 / 改写 / 去 AI 流程与交付闸门；本 Skill 不写正文。
 5. **去 AI 任务从严**：凡去 AI / 唤醒词任务，转交写作 skill 后须监督其严格走完「三遍流程（叙事架构 → 话语流 → 表层风格补丁）、事件层 E1—E4、X0 零解释句、魂穿开篇、独立子代理审计、`deliver.py READY: PASS`」全链，逐条有落盘证据；调用 skill 不等于执行严格，缺任一条即视为流程未跑。详见专家 MD 的「去 AI 硬执行协议」。
 
 ## 五镜头拆解法

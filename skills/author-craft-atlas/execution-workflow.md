@@ -25,7 +25,7 @@
 
 ## 2. 标准执行顺序
 
-1. **先调用内置 skill**：使用 WorkBuddy 的 Skill 工具，`skill: "wuru-fiction-writing"`（中文名「伍入小说写作」，本专家包 `skills/wuru-fiction-writing/`）。不能用记忆中的规则替代。用户带「去AI」唤醒词时，把唤醒词一并传入。
+1. **先调用内置 skill**：使用你所在 agent 的技能/工具，`skill: "wuru-fiction-writing"`（中文名「伍入小说写作」，本专家包 `skills/wuru-fiction-writing/`）。不能用记忆中的规则替代。用户带「去AI」唤醒词时，把唤醒词一并传入。
 2. 用 `author-craft-atlas` 生成创作指引卡，写入**任务指定的输出目录**下的 `编辑产物/设计/`；任务未指定时才写 `<WORKSPACE>/编辑产物/设计/创作指引卡.md`（U3）。
 3. 将指引卡中的「结构单元 / 场景清单 / 情绪曲线 / 视角与语言边界 / 必须避免」明确注入该 skill 的执行卡。
 4. 按该 skill 的 `SKILL.md` 完整流程写作，产物必须落盘。**根目录按此优先级取**：
