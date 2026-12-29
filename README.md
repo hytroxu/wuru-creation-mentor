@@ -34,14 +34,11 @@
 
 ### 安装
 
-1. 把专家包目录放到你的 WorkBuddy 专家市场目录下（形如）：
-   ```
-   <WorkBuddy 数据目录>/.workbuddy/plugins/marketplaces/my-experts/plugins/wuru-creation-mentor/
-   ```
-2. 用平台自带的 `expert-manager` 技能注册，使其在 Copilot Chat 中可见：
-   ```bash
-   python <expert-manager>/scripts/register_expert.py <expert-dir>
-   ```
+把专家包目录放到你自己的 agent 插件目录下（各家 agent 的加载路径不同，形如）：
+```
+<你的 agent 数据目录>/plugins/wuru-creation-mentor/
+```
+然后在你的 agent 里注册 / 启用它（不同 agent 的注册方式不同，参考你所用 agent 的插件文档）。
 
 ### 使用示例
 
@@ -55,7 +52,7 @@
 ## 目录结构
 
 ```
-├── .codebuddy-plugin/plugin.json   # 展示信息与资源声明
+├── .plugin/plugin.json   # 展示信息与资源声明
 ├── agents/wuru-creation-mentor.md # 专家人设与 SOP（含去AI硬执行协议）
 ├── skills/
 │   ├── author-craft-atlas/        # 作家技法库（20 国内 + 20 国际）
