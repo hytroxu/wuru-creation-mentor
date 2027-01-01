@@ -1,10 +1,35 @@
 # 伍入创作导师（Wuru Creation Mentor）
 
-一个把高收入作家的创作技法，翻译成你自己的写作方法，再调用内置技能落地成稿的 AI 创作专家。
+![license](https://img.shields.io/badge/license-MIT-green.svg)
+![version](https://img.shields.io/badge/version-1.12.1-blue.svg)
+![stars](https://img.shields.io/github/stars/hytroxu/wuru-creation-mentor.svg)
+![forks](https://img.shields.io/github/forks/hytroxu/wuru-creation-mentor.svg)
+![skill](https://img.shields.io/badge/built--on-wuru--fiction--writing-success.svg)
 
-- **版本**: 1.12.1
-- **类型**: Agent（单个 AI 专家），分类 `06-ContentCreative`
-- **内置技能**: `author-craft-atlas`（作家技法库）+ `wuru-fiction-writing`（写作流程）
+> **一个把高收入作家的创作技法，翻译成你自己的写作方法，再调用内置技能落地成稿的 AI 创作专家。**
+
+它不代写正文——所有写作 / 改写 / 去AI任务，都通过内置的「伍入小说写作」技能完成，由那个技能的交付闸门兜底。[内置写作技能 →](https://github.com/hytroxu/wuru-fiction-writing)
+
+---
+
+## 30 秒上手
+
+```bash
+# 1. 把专家包目录放进任意支持插件/专家的 agent（Cursor / Claude Code / DeepSeek / 本地 agent 均可）
+git clone https://github.com/hytroxu/wuru-creation-mentor.git
+
+# 2. 在你的 agent 里启用「伍入创作导师」专家，然后说：
+#    「帮我拆解一位高收入作家的代表作，提炼可复用的创作方法，再调用写作技能写一章」
+```
+
+| 你想干嘛 | 怎么说 | 走哪条路 |
+|----------|--------|----------|
+| 拆方法 | 「拆解这位作家的代表作，提炼可复用的叙事方法」 | 五镜头拆解法 |
+| 落指引 | 「把这个'爽感'翻译成结构单元和场景清单」 | 创作指引卡 |
+| 选型 | 「我这个题材该用哪种方法主辅搭配」 | 方法选型（11 个跨作家模式） |
+| 落地成稿 | 「按这些方法调用写作技能写一章」 | 内置「伍入小说写作」技能 |
+
+---
 
 ## 它是什么
 
@@ -35,9 +60,11 @@
 ### 安装
 
 把专家包目录放到你自己的 agent 插件目录下（各家 agent 的加载路径不同，形如）：
+
 ```
 <你的 agent 数据目录>/plugins/wuru-creation-mentor/
 ```
+
 然后在你的 agent 里注册 / 启用它（不同 agent 的注册方式不同，参考你所用 agent 的插件文档）。
 
 ### 使用示例
